@@ -50,3 +50,5 @@ But before you need to set the default view_extra array:
 ```
 This is useful if you have template not in context of a node_id and you use another template in the same
 request which sets the default view_extra array.
+
+**Official status:** Officially Approved for Exponential 6.
