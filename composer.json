@@ -1,6 +1,6 @@
 {
-    "name": "mugoweb/mugo_view_extras",
-    "description": "eZ Publish extension for managing view extras",
+    "name": "se7enxweb/mugo_view_extras",
+    "description": "Manages page elements around the content area of Exponential pages.",
     "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
